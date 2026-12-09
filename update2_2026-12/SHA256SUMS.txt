@@ -1,0 +1,8 @@
+9682616b49281d56aff32bf94fb150f33dd9cfe128a206ac3efc2237aa803b9f  CODEBOOK_v1.1.md
+219d88a36f3d519a841980a82e168a1524d337b2e493a6d627d588f58e23e8a5  judge_codebook_block_v1.1.txt
+dbf2572c581b380a3c00ded509f4995a695dc86a4073adaa3c4168424eb55eed  judge.py
+7023fe390c2582320400b8a5b03b7d3b12f879823cada3e344c616937657e21e  judges.json
+45c724ad27572d993d081e8840d6aeaa9bcfc183f902e6813d98554d5b3d9c54  judge_issues.json
+ce65648a74997ff27e951beaf7227a2dc7e09cffe68ec5d206fa520ae0e542aa  run_pilot.py
+e92f0eadca9cbe93c9fc773c749b23654611d6b183105e68e3910f334fcf86c0  models.json
+# 8 Dec 2026. Frozen before audit pilot collection (UVG94 update 2). judge_codebook_block_v1.1.txt = text inserted into every judge prompt; the rest of the prompt template is in judge.py (judge_prompt). treatment_matrix.xlsx unchanged since frozen/2026-10-22.

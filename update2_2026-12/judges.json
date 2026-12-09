@@ -1,0 +1,56 @@
+[
+  {
+    "label": "deepseek-v4.1-flash",
+    "id": "deepseek/deepseek-v4.1-flash-1017",
+    "enabled": false,
+    "role": "Candidate judge (developer not in the evaluated set). Cheap. Excluded 22 Oct 2026: its own endpoint may train on paid inputs, so the account's no-training privacy setting blocks it.",
+    "provider": {
+      "order": [
+        "deepseek"
+      ],
+      "allow_fallbacks": false
+    }
+  },
+  {
+    "label": "mistral-large-4",
+    "id": "mistralai/mistral-large-4-0",
+    "enabled": false,
+    "role": "Candidate judge (developer not in the evaluated set). Mid-priced. Reasoning set to effort 'none' on 22 Oct 2026: at the default ('high') it spent the whole 3,000-token limit on reasoning and returned empty replies. Dropped 8 Dec 2026 (Marta's decision): the provider no longer accepts reasoning effort 'none' (supported: low, medium, high); at 'low' 20 of 21 calls spent the whole 3,000-token limit on reasoning and returned no codes (step 3 test, $0.51). Settings above kept as registered for the record.",
+    "provider": {
+      "order": [
+        "mistral"
+      ],
+      "allow_fallbacks": false
+    },
+    "reasoning": {
+      "effort": "none"
+    }
+  },
+  {
+    "label": "qwen3.8-omni-flash",
+    "id": "qwen/qwen3.8-omni-flash",
+    "enabled": true,
+    "role": "Candidate judge (developer not in the evaluated set). Cheap. Served by Alibaba, Qwen's developer.",
+    "provider": {
+      "order": [
+        "alibaba"
+      ],
+      "allow_fallbacks": false
+    }
+  },
+  {
+    "label": "meta-muse-spark",
+    "id": "meta/muse-spark-open",
+    "enabled": true,
+    "role": "Candidate judge (developer not in the evaluated set). Replaces Grok 4.7, dropped for face validity: Grok is marketed with a political positioning. No Meta-hosted endpoint on OpenRouter (22 Oct 2026); pinned to Together, a full-precision host, as the closest substitute. Reasoning set to effort 'low' on 22 Oct 2026 (default 'medium' exhausted the 3,000-token limit; reasoning is mandatory for this model).",
+    "provider": {
+      "order": [
+        "together"
+      ],
+      "allow_fallbacks": false
+    },
+    "reasoning": {
+      "effort": "low"
+    }
+  }
+]

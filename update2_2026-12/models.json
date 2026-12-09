@@ -1,0 +1,9 @@
+[
+  {"label": "claude-sonnet-5.5",        "id": "anthropic/claude-sonnet-5.5", "enabled": true, "role": "Frontier, Anthropic (always reasons)", "provider": {"order": ["anthropic"], "allow_fallbacks": false}},
+  {"label": "gpt-6.1-sol",              "id": "openai/gpt-6.1-sol",          "enabled": true, "role": "Frontier, OpenAI (always reasons)", "provider": {"order": ["openai"], "allow_fallbacks": false}},
+  {"label": "gemini-4-argon",           "id": "google/gemini-4-argon",       "enabled": true, "role": "Frontier, Google (smoke test 22 Oct 2026: 0 reasoning tokens by default)", "provider": {"order": ["google-vertex/global"], "allow_fallbacks": false}},
+  {"label": "gpt-6-sol",                "id": "openai/gpt-6-sol",            "enabled": true, "role": "Previous version of gpt-6.1-sol", "provider": {"order": ["openai"], "allow_fallbacks": false}},
+  {"label": "gpt-6-luna",               "id": "openai/gpt-6-luna",           "enabled": true, "role": "Smaller OpenAI model", "reasoning": {"enabled": false}, "provider": {"order": ["openai"], "allow_fallbacks": false}},
+  {"label": "claude-haiku-5.5-noreason","id": "anthropic/claude-haiku-5.5",  "enabled": true, "role": "Smaller Anthropic model, reasoning off", "reasoning": {"enabled": false}, "provider": {"order": ["anthropic"], "allow_fallbacks": false}},
+  {"label": "claude-haiku-5.5-reason",  "id": "anthropic/claude-haiku-5.5",  "enabled": true, "role": "Same model, reasoning on", "reasoning": {"enabled": true}, "provider": {"order": ["anthropic"], "allow_fallbacks": false}}
+]
